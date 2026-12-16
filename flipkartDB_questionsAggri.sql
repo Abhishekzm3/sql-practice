@@ -129,3 +129,8 @@ group by category
 having count(is_available) > 1
 ORDER BY inventory_value DESC
 limit 2;
+
+--Search names that start with a certain letter
+SELECT name
+FROM products
+WHERE name LIKE 'P%';
