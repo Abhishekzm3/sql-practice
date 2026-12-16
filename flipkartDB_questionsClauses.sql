@@ -33,5 +33,3 @@ from products;
 
 --show all the unique categories from the products
 select distinct category from products;
-
-
