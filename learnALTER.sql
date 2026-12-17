@@ -13,6 +13,8 @@ add constraint student_age_check check(age > 18);
 
 TRUNCATE TABLE students RESTART IDENTITY;
 
+alter table students
+drop column school;
 
 ALTER TABLE students
 ADD COLUMN school VARCHAR(50) DEFAULT 'aps';
@@ -22,7 +24,7 @@ alter column school drop default;
 
 select * from students;
 
-INSERT INTO students (name, age, email, school)
+INSERT INTO students (name, age, gmail, school)
 VALUES ('Rohan Verma', 21, 'rohan.verma@example.com', 'dps');
 
 alter table students
