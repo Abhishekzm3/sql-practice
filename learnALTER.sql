@@ -41,3 +41,11 @@ INSERT INTO students (name, age, email) VALUES
   ('Zara Hassan', 19, 'zara.hassan@example.com'),
   ('Lucas Silva', 22, 'lucas.silva@example.com'),
   ('Chloe Bennett', 21, 'chloe.bennett@example.com');
+
+SELECT name, age,
+  CASE
+    WHEN age < 20 THEN 'Teen'
+    WHEN age BETWEEN 20 AND 22 THEN 'Young Adult'
+    ELSE 'Senior'
+  END AS age_group
+FROM students;
